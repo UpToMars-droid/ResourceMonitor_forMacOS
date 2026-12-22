@@ -9,4 +9,8 @@ A quickly vibe coded resource monitor. Compatible with MacOS X or later.
 
 
 
+
+
+
+
 I used the PolyForm Noncommercial License 1.0.0 , here is the link : https://polyformproject.org/licenses/noncommercial/1.0.0 , it is located in the file "LICENSE" . 
